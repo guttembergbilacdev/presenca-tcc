@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel de Presença e Notas</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header>
+    <h1>Painel de Presença e Notas</h1>
+    <p>Faltas, % de presença, média das notas e situação de cada aluno.</p>
+  </header>
+
+  <main>
+
+    <label for="filtroTurma">Turma:</label>
+    <select id="filtroTurma">
+      <option value="">Todas</option>
+    </select>
+
+    <p id="mensagem" role="status"></p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Aluno</th>
+          <th>Matrícula</th>
+          <th>Turma</th>
+          <th>Aulas</th>
+          <th>Faltas</th>
+          <th>% Presença</th>
+          <th>Média</th>
+          <th>Situação</th>
+        </tr>
+      </thead>
+
+      <tbody id="tabela"></tbody>
+    </table>
+  </main>
+
+  <script src="painel.js"></script>
+</body>
+</html>

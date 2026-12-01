@@ -1,0 +1,29 @@
+:root {
+  --fundo: #f4f6f9;
+  --cartao: #ffffff;
+  --texto: #1f2937;
+  --borda: #d9dee7;
+  --destaque: #2563eb;
+  --verde: #15803d;
+  --amarelo: #a16207;
+  --vermelho: #b91c1c;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: var(--fundo); color: var(--texto); }
+header { background: var(--destaque); color: #fff; padding: 20px 24px; }
+header h1 { margin: 0 0 4px; font-size: 1.5rem; }
+header p { margin: 0; opacity: 0.9; }
+main { max-width: 1000px; margin: 24px auto; padding: 0 16px; }
+select { padding: 6px 10px; margin-left: 6px; border: 1px solid var(--borda); border-radius: 6px; }
+#mensagem { min-height: 1.4em; color: var(--vermelho); }
+table { width: 100%; border-collapse: collapse; background: var(--cartao); border: 1px solid var(--borda); }
+th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--borda); }
+th { background: #eef2f7; font-size: 0.85rem; }
+td.numero { text-align: right; }
+.alerta { color: var(--vermelho); font-weight: bold; }
+.situacao { font-weight: bold; }
+.situacao.aprovado { color: var(--verde); }
+.situacao.recuperacao { color: var(--amarelo); }
+.situacao.reprovado { color: var(--vermelho); }
+.situacao.semnotas { color: #6b7280; }
+@media (max-width: 700px) { table { font-size: 0.8rem; } th, td { padding: 6px; } }

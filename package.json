@@ -1,0 +1,16 @@
+{
+  "name": "presenca-tcc",
+  "version": "1.0.0",
+  "description": "TCC - Sistema de presença e notas de alunos (Node.js, Express, SQLite3)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "seed": "node src/seed.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "sqlite3": "^5.1.7"
+  }
+}
